@@ -8,13 +8,13 @@ description: Как оформить ВНЖ для ребёнка до 18 лет
 
 ## Подача, стикер и въезд
 
-1. **Подайте заявление на воссоединение с ребёнком** через DigiD. [Онлайн-форма IND](https://eforms.ind.nl/eDienstverlening/formulier/en-GB/DefaultEnvironment/scFamilieGezin.aspx/Situatie)
+1. **Подайте заявление на воссоединение с ребёнком.** В разделе *Application forms* нажмите *Apply online* и войдите через DigiD. [Страница подачи IND](https://ind.nl/en/residence-permits/family-and-partner/residence-permit-for-minor-child-to-stay-with-parent#application-forms) · [Форма B07004E для подачи по почте (PDF)](https://ind.nl/en/forms/b07004e.pdf)
 2. **В течение 3 месяцев после положительного решения IND подайте на стикер MVV** в посольстве Нидерландов в Москве, если оно указано в письме. [Документы на вклейку](#mvv-sticker-documents) · [Запись в посольство](https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-russian-federation)
 3. **Въедьте в Нидерланды в пределах 90 дней действия MVV.** Проверьте даты на стикере. После въезда заберите карточку ВНЖ в IND и зарегистрируйте ребёнка по своему адресу. [Инструкция IND по MVV](https://ind.nl/en/provisional-residence-permit-mvv) · [Регистрация в муниципалитете](https://www.government.nl/themes/government-and-democracy/personal-data/question-and-answer/when-should-i-register-with-the-personal-records-database-as-a-resident)
 
 ## Документы для подачи
 
-- Загранпаспорта ребёнка и родителя в Нидерландах — цветные сканы страниц с личными данными и всех страниц со штампами. [Чек-лист IND (PDF)](https://ind.nl/en/forms/b07004e.pdf)
+- Загранпаспорта ребёнка и родителя в Нидерландах — цветные сканы страниц с личными данными и всех страниц со штампами.
 - Свидетельство о рождении ребёнка и подтверждение родительских полномочий.
 - Если второй родитель сохраняет родительские полномочия и остаётся в России, приложите первую страницу его загранпаспорта с фото, страницу с подписью, если она отдельно, подписанную декларацию остающегося родителя и нотариальное согласие на переезд ребёнка. [Декларация IND 7148 (PDF)](https://ind.nl/en/forms/7148.pdf)
 - Для родителя, работающего по найму в Нидерландах, — трудовой договор, три последних расчётных листка (*payslips*) и подписанная декларация работодателя (*werkgeversverklaring*). [Форма IND 7610 (PDF)](https://ind.nl/en/forms/7610.pdf)

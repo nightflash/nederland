@@ -155,6 +155,7 @@ export default defineConfig({
             ],
           },
           { text: 'Виза для родственников', link: '/documents/visa' },
+          { text: 'Воссоединение с ребёнком до 18 лет', link: '/documents/child-reunification' },
         ],
       },
       {

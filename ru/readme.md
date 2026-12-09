@@ -25,6 +25,7 @@ description: Практический русскоязычный гид для �
   * [Биометрический загранпаспорт](./documents/biometric-passport.md)
   * [Выход из гражданства России](./documents/renunciation-of-russian-citizenship.md)
   * [Виза в Нидерланды для родственников](./documents/visa.md)
+  * [Воссоединение с ребёнком до 18 лет](./documents/child-reunification.md)
 * [Интеграция](/integration/)
   * [Оценка иностранного диплома](./integration/diploma-evaluation.md)
   * [Интеграционные экзамены](./integration/exams.md)

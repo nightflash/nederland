@@ -190,6 +190,7 @@ export default defineConfig({
           { text: 'Система образования', link: '/children/education' },
           { text: 'Прескул и VVE', link: '/children/preschool' },
           { text: 'Виды школ', link: '/children/school-types' },
+          { text: 'Дети экспаты', link: '/children/expat-children' },
         ],
       },
       { text: '☕ Поддержать проект', link: '/donate' },
